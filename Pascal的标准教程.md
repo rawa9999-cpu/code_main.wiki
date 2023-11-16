@@ -1,0 +1,1 @@
+[pascal语言](https://iowiki.com/pascal/pascal_index.html)
