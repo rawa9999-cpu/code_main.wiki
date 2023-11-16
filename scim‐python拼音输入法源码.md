@@ -1,0 +1,1 @@
+[scim-python拼音输入法源码](https://code.google.com/archive/p/scim-python/downloads)
